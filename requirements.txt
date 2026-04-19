@@ -1,0 +1,7 @@
+“I built a full-stack Student Management System using Python + Streamlit + SQLite”
+
+
+streamlit
+pandas
+matplotlib
+fpdf
